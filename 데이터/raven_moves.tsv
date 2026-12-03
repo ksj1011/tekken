@@ -1,0 +1,163 @@
+id	name	target	damage	startup	block	hit	ch	crush
+Raven-H.2+3	Pandemonium	m,t	20,35	i18~20	+14g	+3a		
+Raven-df+1,H.4	Body Blow > Phantom Mace	,sm,sm	,25,(30)	i18~27, i44~45	-3~-2	+6cg		js51~54, fs55~57
+Raven-db+2,1,H.1	Assassin's Sting > Phantom Javelin	,sm,sm	,24,(30)	i18~19, i39~47	-3~+5	+2a (-7)		js48~61, fs62~64
+Raven-b+2,4,H.2	Missing Worm > Phantom Halberd	,sm,sm	,21,(30)	i19~20, i39~41	-3~-1	+24a (+9)		js44~57, fs58~60
+Raven-f,f,F+3,H.4	Typhon Fang Phantom	,sm	,20	i19~20	+7~+8	+72a (+56)		js1~10, fs11~13
+Raven-ws3,H.2	Trident Kick > Phantom Halberd	,sm,sm	,21 (14),(30)	i19~20, i39~41	-3~-1	+65a (+49)		js44~57, fs58~60
+Raven-qcf+1,H.2	Fatal Elbow > Phantom Halberd	,sm,sm	,21,(30)	i19~20, i39~41	-3~-1	+24a (+9)		
+Raven-SZN.1,H.4	Swift Blade > Phantom Mace	,sm,sm	,25,30	i18~27, i44~45	-3~-2	+6c		
+Raven-SZN.3,H.2	Radius Flail > Phantom Halberd	,sm,sm	,21,30	i19~20 i39~41	-3~-1	+24a (+9)		
+Raven-BT.2,2,H.1	Blinding Knife ＞ Phantom Javelin	,sm,sm	,24,30	i18~19, i39~47	-3	+2a (-7)		
+Raven-BT.f+2,4,H.2	Cold Worm > Phantom Halberd	,sm,sm	,21,30	i19~20 i39~41	-3~-1	+24a (+9)		
+Raven-1	Jab	h	5	i10	+1	+8		
+Raven-1,2	Left Right Combo	,h	,12	,i12	-3	+7		
+Raven-1,2,4	Left Right Combo > Black Hole	,M	,20	,i23~25	-14~-12	+15a (-2)		,js23~42 fs43~45
+Raven-2	Right Jab	h	9	i10	-1	+8		
+Raven-2,3	PDK Combo	,l	,10	,i22	-13	-2		,cs6~
+Raven-2,4	PK Combo	,h	,16	,i18~19	-8~-7	+8		
+Raven-3		m	10	,i14~15	-8~-7	+3~+4		
+Raven-3,3		,h	,16	,i17~18	-8~-7	+5~+6		
+Raven-3,3,4	Valkyrie Lance Combo	,h	,20	,i26~27	-9	+13c	+66a (+50)	
+Raven-4	High Kick	h	16	i12~13	-7~-6	+3~+4		
+Raven-4,1	Brocken Connect	,h	,13	,i19~20	-3~-2	+7~+8		
+Raven-3~4	Chariot	m,M	10,16	i25~26 i31~36	-9~-4	+19a		
+Raven-3~4,F	Chariot to Blind Roll				-39~-36	-8		is8~30 ,js13~41 fs42~44
+Raven-4~3	Hydra Bite	m,m	8,10	i16 i29~30	-16~-15	+31a (+21)		js14~27 fs28~30
+Raven-4~3,1	Hydra Bite Low	,l	,15	,i34~35	-13~-2	+4~+5		,cs1~
+Raven-4~3,3	Hydra Bite High	,h	,18	,i24~27	-3~+0	+14a		
+Raven-4~3,4	Hydra Bite Mid	,m	,20	,i33~34	-14~-13	+15a		
+Raven-1+2	Crusader	m	20	i14	-9	+15a		
+Raven-f+2		m	10	i15~16	-12~-11	-1~+0		
+Raven-f+2,3	Tartaros	,M	,13	,i21~22	-9~-8	+6c~+7c		
+Raven-f+3		m	18	i17	-9	+3		
+Raven-f+3,2	Circling Winds	,m	,21	,i30	-14	+10a (+1)	+30a (+22)	
+Raven-f+4	Lance Kick	h	17	i15~16	-12	+67a (+51)		
+Raven-f+1+2	Minos Typhoon	h,m	10,20	i18~19, i7	-13	+30a (+4)		pc7~17
+Raven-df+1	Body Blow	m	13	i14~15	-2~-1	+8~+9		
+Raven-df+1,4	Body Blow > Phantom Mace	,sm	,25	,i18~27	-13	+6c		
+Raven-df+2	Uppercut	m	15	i16~18	-13~-11	+30a (+20)		
+Raven-df+2,3	Meat Hook	,h	,17	,i12~13	-8~-7	+28a (+19)		
+Raven-df+2,4	Bolt Stunner	,m	,24	,i12~13	-15~-14	+11a (+2)		
+Raven-df+3	Shadow Snap Kick	h	17	i16~17	-9~-8	+12a	+46a (+36)	cs6~17
+Raven-df+4		m	15	i15~16	-9~-8	+2~+3		
+Raven-df+4,4	Pendulum Kick	,M	,16	,i22~25	-14~-13	+6a		
+Raven-df+4,4,3	Pendulum Shadow	,M	,22	,i27~30	-6~-3	+18a		,js1~27 fs28~30
+Raven-df+3+4	Crouch Step							cs4~25
+Raven-d+1	Crouch Jab	sl	5	i10	-5	+6		cs4~
+Raven-d+2	Crouch Straight	sl	8	i11	-4	+7		cs4~
+Raven-d+3	Stinging Low	L	10	i15	-11	+0		
+Raven-d+4	Basilisk Fang	L	18	i21	-13	-2	+13g	cs6~
+Raven-db+2	Assassin's Sting	m	13	i13~14	-4~-3	+5~+6		
+Raven-db+2,1	Assassin's Sting Combo	,h	,15	,i22~23	-1~+0	+8~+9		
+Raven-db+2,1,1	Assassin's Sting > Phantom Javelin	,sm	,24	,i18~19	-13	+2a (-7)		
+Raven-db+3	Killer Bee	L	19	i28~29	-12~-11	+5~+6	+39d	js8~24 fs25~27 cs28~
+Raven-db+4	Shinobi Cyclone	L	21	i24~25	-14~-13	+4c~+5c	+37a	cs6~49
+Raven-b+1	Elbow Strike	h	21	i16~17	+7c~+8c	+10c~+11c	+33d	
+Raven-b+2		h	12	i15~17	-14~-12	-3~-1		
+Raven-b+2,2		,m	,17	,i22	-3	+6	+8	
+Raven-b+2,2,3	Unicorn's Tail	,M	,20	i21~22	-19~-18	+12a (-5)	+26a (+16)	
+Raven-b+2,2,1+2	Deadly Talon	,L	,20	,i20~21	-30~-29	+3d		,cs18~29
+Raven-b+2,4	Missing Worm	,h	,13	,i24~25	-7~-6	+4~+5		
+Raven-b+2,4,2	Missing Worm > Phantom Halberd	,sm	,21	,i19~20	-13	+24a (+9)		
+Raven-b+3	Hades Heel	M	23	i27~29	+4~+6	+15a		
+Raven-b+4		m	13	i14~15	-9~-8	-1~+0		
+Raven-b+4,4	Skull Smasher	,m	,20	,i17~19	-8~-6	+6c~+8c		
+Raven-b+4,B+4	Skull Smasher Feint	,M	,24	,i37~42	+1c~+6c	+2c~+7c	+12a	
+Raven-b+4,B+4~3	Skull Smasher Feint Low	,L	,11	,i20	-11	+0		,cs12~37
+Raven-b+4,B+4~3,3+4	Skull Spin	,m	,15	,i26~30	-25~-21	+6a		
+Raven-b+1+2	Alternating Smash	m	30	i28~30	-15~-13	+20a (+10)		
+Raven-ub+1		m	11	i16	-6	+5		
+Raven-u+3	Deathbringer	h	23	i27~28	+2	+6~+7		js9~30 fs31~33
+Raven-u+3,3	Deathbringer Low	,L	,18	i31~32	-16~-15	+16a		,cs14~39
+Raven-uf+4,4	Stormbringer	,m	,20	,i16~19	-15	+9g~12g	+21a	
+Raven-uf+3+4		m	17	i23~25	-13	+17a		js8~26
+Raven-uf+3+4,4		,L	,9	,i21~22	-11~-10	+0~+1		cs1~41
+Raven-uf+3+4,4,2	Chakram	,m	,21	,i21	-13	+10a		
+Raven-uf+3+4,3+4	Spinning Chakram	,m	,15	,i20~24	-25~-21	+6a		
+Raven-uf,n,4	Delayed Rising Toe Kick	m	20	i23~25	-13~-11	+32a (+22)		js9~30 fs31~33
+Raven-f,F+3	Sudden Strike	m	20	i15~18	-14~-11	+43a (+29)		js7~23 fs24~26
+Raven-f,F+4	Iron Maul	m	21	i15~17	-10~-8	+21a (+4)		
+Raven-b,B+2	War Hound	m,h	15,21	i17~18 i30~31	-10~-9	+5~+6		ps1?~
+Raven-b,B+2,P	Blind Ghost	,t	,35	,i15~25	-8~+2	+0d		
+Raven-FC.1	Crouch Jab	sl	5	i10	-5	+6		cs1~
+Raven-FC.2	Crouch Straight	sl	8	i11	-4	+7		cs1~
+Raven-FC.3	Crouch Spin Kick	L	10	i16	-17	-6		cs1~
+Raven-FC.4	Crouch Chin Kick	l	6	i12	-15	-4		cs1~
+Raven-FC.df+3	Aqua Spider	L	17	i20~22	-9~-7	+2~+4	+30d	cs1~35
+Raven-FC.df+3+4	Tornado Destruction	L,sm	17,25	i18~20 i34~36	-23~-21	-5a		cs1~17
+Raven-FC.df,d,DF	Crouch Step							cs1~30
+Raven-FC.df,d,df,f	Crouch Step to Shadow Sprint							
+Raven-ws1	Rising Uppercut	m	14	i14~15	-14~-13	+35a (+25)		
+Raven-ws2	Jackknife Elbow	m	17	i13~14	-8~-7	+8~+9	+37a (+27)	
+Raven-ws3	Trident Kick	m	18	i16~17	-8~-7	+0s		
+Raven-ws3,2	Trident Kick > Phantom Halberd	,sm	,21 (14)	,i19~20	-13	+65a (+49)		
+Raven-ws4	Shadow Snap Kick	m	18	i11~12	-7~-6	+7~+8		
+Raven-ws3+4	Spinning Middle Kick	m	20	i16~18	-12	+7~+9		
+Raven-qcf	Shadow Sprint							
+Raven-qcf+1	Fatal Elbow	m	15	i16	-6	+9	+13	
+Raven-qcf+1,2	Fatal Elbow > Phantom Halberd	,sm	,21	,i19~20	-13	+24a (+9)		
+Raven-qcf+2	Buzzsaw	L	18	i22~23	-12~-11	+5~+6	+14~+15	cs10~45
+Raven-qcf+2~1	Laevateinn	m	25	i20~21	-9~-8	+24a (+14)		
+Raven-qcf+3	Poison Needle > Nightmare	h,t	16,14	i16~17	-7~-6	-4d		
+Raven-qcf+4	Black Hole	M	15	i18~20	-14~-12	+32a (+22)		fs20~32
+Raven-qcf+1+2	Hellhound	m,m	10,20	i24 i35	±0	+11a (+2)		
+Raven-SZN.1	Swift Blade	h	12	i14~15	+1	+8~+9	+13	
+Raven-SZN.1,4	Swift Blade > Phantom Mace	,sm	,25	,i18~27	-13	+6c		
+Raven-SZN.2	Dual Thanatos	m,sm	20,10	i18, i23~24	-9	+7a (-2)		
+Raven-SZN.3,2	Radius Flail > Phantom Halberd	,sm	,21	,i19~20	-13	+24a (+9)		
+Raven-SZN.4	Cocytus Glide	L	21	i17~24	-14~-7	+4~+11g	+13a~+20a	cs6~
+Raven-SZN.1+2	Oceanus Fissure	h	25	i15~16	+0~+1	+23a	+69a (+53)	
+Raven-SZN.3+4	Blind Strike	m	25	i27~30	-6	+18a		js
+Raven-SZN.F	Shadow Sprint							
+Raven-SZN.U	Blind Fall							js1~17 fs15~17
+Raven-SZN.D	Blind Fall to Crouching State							js1~17 fs15~17
+Raven-SZN.B	Blind Labyrinth							js1~17 fs15~17
+Raven-b+3+4	Labyrinth							
+Raven-BT.b+3+4	Labyrinth to Front							
+Raven-BT.1	Blind Axe	h	7	i8	-1~+0	+5~+6		
+Raven-BT.1,4	Blind Lance	,h	,23	,i16~17	-8~-7	+14c	+67a (+51)	
+Raven-BT.2	Backfist	h	9	i10	+0	+7		
+Raven-BT.2,1	Backfist > Straight	,h	,10	,i14	-1	+3		
+Raven-BT.2,2	Blinding Knife	,m	,12	,i21~22	-9~-8	+2~+3		
+Raven-BT.2,2,1	Blinding Knife > Phantom Javelin	,sm	,24	,i18~19	-13	+2a (-7)		
+Raven-BT.3		h	10	i10	-11	+0		
+Raven-BT.3,4		,m	,17	,i28~30	+0~+2	+1~+3	+11g~+13g	
+Raven-BT.3,4,3	Crescent Mirage	,M	,22	,i27~30	-6~-3	+18a		,js1~27 fs28~30
+Raven-BT.3,4,4	Fafnir	,M	,21	,i32~34	-9~-8	+5a		,js12~31 fs32~34
+Raven-BT.4	Chronos Lathe	m	21	i19~20	-5~-4	+18c		js6~19
+Raven-BT.1+2	Crusader	m	23	i15~16	-13	+30a (+22)		pc6~14
+Raven-BT.3+4	Spiral Cannon	m,m	5,16	i15 i34~35	-14	+34a (+24)		js13~31 fs32~34
+Raven-BT.f+1	Soul Steal	m	18	i16	-8	+6		
+Raven-BT.f+2		m	13	i17~18	-5~-4	+6~+7		
+Raven-BT.f+2,3	Cold Massacre	,M	,15	,i24~25	-7~-6	+14c~+15c		
+Raven-BT.f+2,4	Cold Worm	,h	,17	,i20~21	-7~-6	+4~+5		
+Raven-BT.f+2,4,2	Cold Worm > Phantom Halberd	,sm	,21	,i19~20	-13	+24a (+9)		
+Raven-BT.f+3	Demon Knee	m	17	i13~14	-5~-4	+6	+14	
+Raven-BT.f+4	Kama Kick	L	13	i16	-9	+4		
+Raven-BT.f+4,1	Trick Bang	,h	,15	,i22~23	-9~-8	+5~+6		
+Raven-BT.f+3+4	Reverse Chakram	M	24	i25~27	-9~-7	+5a		js5~24 fs25~27 cs28~51
+Raven-BT.d+1	Crouch Spin Knuckle	sl	5	i10	-5	+6		cs1~
+Raven-BT.d+3	Shinobi Cyclone	L	16	i25~27	-26~-24	+0~+2		cs4~48
+Raven-BT.d+4	Crouch Spin Kick	l	6	i12	-15	-4		cs1~
+Raven-BT.b+2		m	14	i16~17	-2~-1	+6~+7		
+Raven-BT.b+2,3	Abyss Cannon	,m,m	,5,16	,i20 i39~40	-14	+34a (+24)		,js18~36 fs37~39
+Raven-BT.b+3	Cannon Tail	h	22	i18~19	+4~+5	+41a		
+Raven-BT.f,F+3	Gremlin Smasher	m	25	i21~22	-9~-8	+8a		cs4~22
+Raven-BT.f,F+3+4	Vermillion	L	17	i23~30	-18~-11	+24a		fs13~21 cs18~49
+Raven-BT.f+1+2	Sixth Sense							ps1~8
+Raven-BT.f+1+2,P		t	25			+5d		
+Raven-1+2+3+4	Ki Charge							
+Raven-1+2+3+4,b,f,1+2	Dead End	,m!	,60	,i59~61		+21a (+11)		,cs12~42
+Raven-(Back to wall).b,​b,​UB	Wall Jump Attack	m	21	i40~43	+6~+9	+28a (+19)		is8~13, fs18~26, js27~45, fs46~48
+Raven-UB,b	Back Handspring							js10~38 fs39~41
+Raven-UB,b,3+4	Pandora Spin	m!,m!,M!	,20,20,20	,i38~40 i46~49 i51~54		-19a		,js21~56
+Raven-b+1+3								
+Raven-b+1+3,P								
+Raven-1+3	Grave Digger	t	35	i12~14	-6	+0d		
+Raven-2+4	Salamander	t	35	i12~14	-3	+0d		
+Raven-Left throw	Neck Ringer	t	40		-3	-3d		
+Raven-Right throw	Swift Assassin	t	40		-3	-4d		
+Raven-Back throw	Dark Matter	t	50			-4d		
+Raven-df+1+4	Orbiting Moon	t	35	i11	-2	+0d		
+Raven-uf+1+2	Undertaker	t	40	i12	-2	+0d		
